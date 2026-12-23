@@ -1,7 +1,5 @@
-certifi==2026.11.20
-charset-normalizer==3.5.3
-idna==3.22
-packaging==26.4
-requests==2.34.2
-urllib3==2.8.1
-wheel==0.48.0
+
+flask==3.0.3
+numpy==1.26.4
+scikit-learn==1.0.2
+requests==2.32.3
